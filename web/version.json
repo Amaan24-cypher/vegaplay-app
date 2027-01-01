@@ -1,7 +1,7 @@
 {
   "versionCode": 1,
   "versionName": "1.0.0",
-  "apkUrl": "https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPO_NAME/releases/latest/download/app-release.apk",
+  "apkUrl": "https://github.com/Amaan24-cypher/vegaplay-app/releases/latest/download/app-release.apk",
   "forceUpdate": false,
   "releaseNotes": "Initial release with WebView wrapper, offline fallback, and OTA update checker."
 }
