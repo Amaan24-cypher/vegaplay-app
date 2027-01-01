@@ -1,0 +1,23 @@
+{
+  "packageId": "com.vegaplay.app",
+  "host": "vegaplay.im",
+  "name": "VegaPlay",
+  "launcherName": "VegaPlay",
+  "display": "standalone",
+  "themeColor": "#6366F1",
+  "navigationColor": "#0B0F19",
+  "backgroundColor": "#0B0F19",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://YOUR_GITHUB_USERNAME.github.io/YOUR_REPO_NAME/icons/icon-512.svg",
+  "splashScreenFadeOutDuration": 300,
+  "signingKey": {
+    "path": "./release.keystore",
+    "alias": "vegaplay"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "fallbackType": "customtabs",
+  "isChromeOSOnly": false,
+  "minSdkVersion": 24
+}
